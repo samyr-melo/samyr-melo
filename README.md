@@ -1,5 +1,3 @@
-# Samyr Melo - Desenvolver Web
-
   
 - Habilidades:
 
